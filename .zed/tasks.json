@@ -1,0 +1,18 @@
+[
+  {
+    "label": "Build",
+    "command": "meson compile -C build",
+    "use_new_terminal": false,
+  },
+  {
+    "label": "Run Game",
+    "command": "./build/cpp_raylib",
+    "use_new_terminal": false,
+  },
+  {
+    "label": "Build + Run",
+    "command": "meson compile -C build && ./build/cpp_raylib",
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+  },
+]
