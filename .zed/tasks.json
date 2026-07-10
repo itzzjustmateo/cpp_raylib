@@ -3,11 +3,13 @@
     "label": "Build",
     "command": "meson compile -C build",
     "use_new_terminal": false,
+    "allow_concurrent_runs": false
   },
   {
     "label": "Run Game",
     "command": "./build/cpp_raylib",
     "use_new_terminal": false,
+    "allow_concurrent_runs": false
   },
   {
     "label": "Build + Run",
