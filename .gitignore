@@ -1,40 +1,42 @@
-<<<<<<< HEAD
-build/
+# IDEs
 .vscode/
 .idea/
+
+# Build directories
+build/
+Build/
+build-*/
+
+# Compilation database
 compile_commands.json
-=======
+
 # Prerequisites
 *.d
 
-# Compiled Object files
+# Compiled object files
 *.slo
 *.lo
 *.o
 *.obj
 
-# Precompiled Headers
+# Precompiled headers
 *.gch
 *.pch
 
 # Linker files
 *.ilk
 
-# Debugger Files
+# Debugger files
 *.pdb
+*.dwo
 
-# Compiled Dynamic libraries
+# Shared libraries
 *.so
+*.so.*
 *.dylib
 *.dll
-*.so.*
 
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
+# Static libraries
 *.lai
 *.la
 *.a
@@ -45,10 +47,9 @@ compile_commands.json
 *.out
 *.app
 
-# Build directories
-build/
-Build/
-build-*/
+# Fortran module files
+*.mod
+*.smod
 
 # CMake generated files
 CMakeFiles/
@@ -56,7 +57,6 @@ CMakeCache.txt
 cmake_install.cmake
 Makefile
 install_manifest.txt
-compile_commands.json
 
 # Temporary files
 *.tmp
@@ -67,10 +67,6 @@ compile_commands.json
 # vcpkg
 vcpkg_installed/
 
-# debug information files
-*.dwo
-
-# test output & cache
+# Test output & cache
 Testing/
 .cache/
->>>>>>> c67fd4f79795f4deed7a9a7b1d3778823ad6b48c
